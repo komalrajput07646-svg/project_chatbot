@@ -17,3 +17,5 @@ A simple Chatbot build using Python that responds to user input with predefined 
 1. Open the project in VS Code
 2. Run the project file:
     python chatbot.py
+# Author
+Komal Rajput
